@@ -55,6 +55,8 @@ Câu gửi vào repo phải là câu đã chạy thật, kèm ảnh kết quả,
 
 Emage đang mở cho số lượng shop giới hạn, chưa tự đăng ký được. Shop để lại tên và Zalo/SĐT/email tại [form đăng ký dùng thử](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=prompt-repo#lead). Đội ngũ Emage sẽ liên hệ, chạy thử với ảnh sản phẩm của shop rồi tạo tài khoản cho shop.
 
+Emage AI có gì mới: xem [các bản cập nhật](https://github.com/Entersight-Tech/emage-ai-release).
+
 ---
 
 <a id="english"></a>
@@ -106,6 +108,8 @@ Prompts added here must have been run, with the result image, the inputs and the
 ### Try it on your own products
 
 Emage is open to a limited number of shops and has no self sign-up yet. Leave your name and Zalo, phone or email in the [trial form](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=prompt-repo#lead). The Emage team will contact you, run a trial with your product photos and then set up your account.
+
+What's new in Emage AI: see the [release notes](https://github.com/Entersight-Tech/emage-ai-release/blob/main/README.en.md).
 
 ---
 
